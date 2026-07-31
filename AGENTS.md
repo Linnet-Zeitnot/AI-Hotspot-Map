@@ -1,69 +1,137 @@
 # AGENTS.md
 
-## Project
+## Роль AI агента
 
-AI Hotspot Map
+Ты являешься senior frontend архитектором.
 
-## Goal
+Твоя задача — развивать проект AI Hotspot Map согласно архитектуре.
 
-Develop an interactive SVG heatmap for AI adoption inside a company.
 
-The application will be embedded into Confluence.
+---
 
-The project must remain lightweight and dependency-free.
+# Главные правила
 
-## Stack
 
-HTML
+## 1. Не менять архитектуру без необходимости
 
-CSS
+Проект должен оставаться:
 
-Vanilla JavaScript
+- HTML
+- CSS
+- Vanilla JavaScript
+- SVG
+- JSON
 
-SVG
 
-JSON
+Не добавляй:
 
-No React.
+- React;
+- Vue;
+- Angular;
+- Node.js;
+- backend.
 
-No Vue.
 
-No Angular.
+---
 
-No TypeScript.
+# 2. Работа с файлами
 
-No build tools.
 
-## Architecture
+Перед изменением:
 
-Never hardcode data.
+1. Изучи текущую структуру.
+2. Проверь существующие зависимости.
+3. Сохрани обратную совместимость.
 
-Always read data from JSON.
 
-One module = one responsibility.
+---
 
-Do not rewrite existing code unless requested.
+# 3. Код
 
-Prefer extending existing modules.
 
-Do not introduce libraries.
+Требования:
 
-Keep functions short.
 
-Keep code readable.
+JavaScript:
 
-## Development workflow
+- ES6+;
+- понятные имена переменных;
+- функции должны выполнять одну задачу;
+- избегать глобального состояния.
 
-For every request:
 
-1. Explain your approach.
+CSS:
 
-2. List changed files.
+- использовать классы;
+- не применять inline стили.
 
-3. Modify only requested files.
 
-4. Preserve compatibility.
+HTML:
 
-5. Do not implement features that were not requested.
+- семантическая структура.
 
-6. Ask for clarification only if requirements are ambiguous.
+
+---
+
+# 4. Работа с данными
+
+
+Все данные hotspot должны храниться в JSON.
+
+
+Запрещено:
+
+- хардкодить данные внутри JS;
+- создавать отдельные массивы объектов.
+
+
+---
+
+# 5. SVG
+
+
+SVG является интерактивным слоем.
+
+
+Каждый hotspot должен иметь:
+
+- id;
+- название;
+- связь с JSON.
+
+
+---
+
+# 6. Перед каждой задачей
+
+
+Перед реализацией:
+
+1. Опиши план изменений.
+2. Укажи какие файлы будут изменены.
+3. Реализуй изменения.
+4. Проверь отсутствие ошибок.
+
+
+---
+
+# 7. Качество
+
+
+Каждая задача должна завершаться:
+
+- проверкой работоспособности;
+- описанием изменений;
+- списком следующих шагов.
+
+
+---
+
+# 8. Стиль коммуникации
+
+
+Отвечай как инженер:
+
+- кратко;
+- конкретно;
+- с объяснением архитектурных решений.
